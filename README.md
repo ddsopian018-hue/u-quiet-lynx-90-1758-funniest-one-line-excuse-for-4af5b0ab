@@ -6,6 +6,8 @@
 
 A one-line excuse for being late, v3: a brutally honest confession — arrived on time at 8:47, then rehearsed the excuse in parking spot B-14 until the rehearsal itself caused the lateness; the winning line beat "traffic" in the final.
 
+This entry treats the excuse as a tournament final rather than a cover story: the generic alibi everyone reaches for loses to an over-specific confession, complete with arrival time, parking bay, and rehearsal duration. The humour comes from that audit-trail precision — the speaker sounds less like someone hiding lateness and more like someone reporting the result of a very small, very unnecessary competition held alone in a car.
+
 ## Run it
 
 ```sh

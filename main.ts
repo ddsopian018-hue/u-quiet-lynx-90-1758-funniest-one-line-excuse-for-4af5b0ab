@@ -1,10 +1,18 @@
+// The excuse works by staging a tiny knockout bracket in the car park.
+// One finalist is the classic, weightless alibi: "traffic".
+// The other finalist is the truth, over-documented on purpose:
+// a clock reading, a painted bay number, a counted rehearsal.
+// Specificity is the tell — liars polish, confessors itemise.
+// When the honest sentence wins, saying it becomes the proof,
+// because the audience hears the champion delivered live.
+// Eleven minutes of preparation for one line is the real confession:
+// the lateness was brief, but the cover story got a full rehearsal.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-/* v3, same confession hinge as v2 (on time at 8:47, rehearsal in B-14 caused the lateness), one element sharpened: the winning excuse names the cliché it beat — "traffic". */
-const line =
-  "I arrived at 8:47 and sat in parking spot B-14 for 11 minutes rehearsing an excuse for being late — this sentence just beat \"traffic\" in the final.";
+const championLine =
+  'I arrived at 8:47 and sat in parking spot B-14 for 11 minutes rehearsing an excuse for being late — this sentence just beat "traffic" in the final.';
 
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
-mkdirSync(outputDir, { recursive: true });
-writeFileSync(join(outputDir, "entry.txt"), line + "\n", "utf8");
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkdirSync(outDir, { recursive: true });
+writeFileSync(join(outDir, "entry.txt"), championLine + "\n", "utf8");
